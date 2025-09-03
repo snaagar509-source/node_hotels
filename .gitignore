@@ -1,0 +1,6 @@
+# ignore Node_modue directory
+Node_modules/
+
+
+#other entries...
+
